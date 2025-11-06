@@ -1,0 +1,1 @@
+var json_Untitledmap_10 = {"type":"FeatureCollection","name":"Untitledmap_10","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"name":"Central Khonkaen","description":null},"geometry":{"type":"Point","coordinates":[102.8244161,16.4325713]}}]}
